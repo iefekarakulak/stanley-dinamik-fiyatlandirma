@@ -1,6 +1,6 @@
 {
  "aciklama": "Demo modu için Amazon TR'den toplanmış gerçek Stanley ilanlarının anlık görüntüsü.",
- "tarama_tarihi": "2026-12-16",
+ "tarama_tarihi": "2026-12-17",
  "ilanlar": [
   {
    "tarih": "2026-12-16 22:56:25",
@@ -17,7 +17,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B000T21JFE",
    "baslik": "stanley classic legendary 1.1qt vakumlu termos 1 litre - yeşil 2.0 (hammertone green) | paslanmaz çelik",
    "fiyat": 2149.0,
@@ -28,10 +28,10 @@
    "puan": 4.5,
    "onceki_fiyat": 2249.1,
    "stok_adedi": null,
-   "sponsorlu": 1
+   "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B002T99CRW",
    "baslik": "stanley classic legendary food jar yemek termosu 0.7 litre - hammertone green | paslanmaz çelik",
    "fiyat": 2475.0,
@@ -45,7 +45,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B07P1T5H5L",
    "baslik": "stanley classic legendary 1.1qt vakumlu termos 1 litre - yeşil (hammertone green) | paslanmaz çelik",
    "fiyat": 2249.1,
@@ -55,11 +55,11 @@
    "yorum_sayisi": 3249,
    "puan": 4.5,
    "onceki_fiyat": null,
-   "stok_adedi": 4,
+   "stok_adedi": 2,
    "sponsorlu": 1
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B07P6D2F69",
    "baslik": "stanley classic legendary 1.5qt vakumlu termos 1.4 litre - mat siyah | paslanmaz çelik",
    "fiyat": 2754.99,
@@ -73,7 +73,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B07P7B2XHT",
    "baslik": "stanley classic legendary 2qt vakumlu termos 1.9 litre - mat siyah | paslanmaz çelik",
    "fiyat": 2199.0,
@@ -87,7 +87,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B07P8GBDQL",
    "baslik": "stanley classic legendary 0.47l vakumlu termos 0.47 litre - mat siyah | paslanmaz çelik",
    "fiyat": 2122.0,
@@ -129,7 +129,21 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B07PBLKXYV",
+   "baslik": "stanley classic legendary 1.5qt vakumlu termos 1.4 litre - yeşil (hammertone green) | paslanmaz çelik",
+   "fiyat": 2909.03,
+   "hacim_litre": 1.4,
+   "aylik_satis_rozeti": null,
+   "aylik_satis_tahmini": null,
+   "yorum_sayisi": 5341,
+   "puan": 4.6,
+   "onceki_fiyat": 2958.99,
+   "stok_adedi": null,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B07PBN67YJ",
    "baslik": "stanley classic legendary 2qt vakumlu termos 1.9 litre - yeşil (hammertone green) | paslanmaz çelik",
    "fiyat": 2399.0,
@@ -140,13 +154,13 @@
    "puan": 4.4,
    "onceki_fiyat": null,
    "stok_adedi": null,
-   "sponsorlu": 1
+   "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B07PVF47BB",
    "baslik": "stanley classic flask cep matarasi 0.23 litre - yeşil (hammertone green) | paslanmaz çelik",
-   "fiyat": 1476.0,
+   "fiyat": 1484.1,
    "hacim_litre": 0.23,
    "aylik_satis_rozeti": "Geçen ay 100 adetten fazla satın alındı",
    "aylik_satis_tahmini": 100,
@@ -157,7 +171,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B07PWC7X9P",
    "baslik": "stanley classic flask cep matarasi 0.23 litre - mat siyah | paslanmaz çelik",
    "fiyat": 1682.24,
@@ -171,7 +185,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B07PYNBYMY",
    "baslik": "stanley vacuum stein termos bardak 0.7 litre - yeşil (hammertone green) | paslanmaz çelik",
    "fiyat": 1399.0,
@@ -185,7 +199,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B085V52MVK",
    "baslik": "stanley adventure taşinabilir soğutucu çanta, 15.1 lt",
    "fiyat": 11699.1,
@@ -199,7 +213,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B08THQ7LZC",
    "baslik": "stanley klasik trigger-action termos bardak, 0.35 lt",
    "fiyat": 2135.0,
@@ -213,7 +227,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B09717VLQF",
    "baslik": "stanley adventure cook set pişirme ve yemek seti 1 litre - paslanmaz çelik | paslanmaz çelik",
    "fiyat": 1869.11,
@@ -241,7 +255,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0BKLPF6FX",
    "baslik": "stanley classic legendary 2.5qt vakumlu termos 2.3 litre - yeşil (hammertone green) | paslanmaz çelik",
    "fiyat": 2961.0,
@@ -252,10 +266,24 @@
    "puan": 4.6,
    "onceki_fiyat": null,
    "stok_adedi": null,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0BKLRT453",
+   "baslik": "stanley classic legendary 2.5qt vakumlu termos 2.3 litre - mat siyah | paslanmaz çelik",
+   "fiyat": 2970.0,
+   "hacim_litre": 2.3,
+   "aylik_satis_rozeti": null,
+   "aylik_satis_tahmini": null,
+   "yorum_sayisi": 1107,
+   "puan": 4.5,
+   "onceki_fiyat": null,
+   "stok_adedi": 1,
    "sponsorlu": 1
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0BZVLFDLG",
    "baslik": "stanley the everyday camp mug 0.35l termos bardak 10-13094-0059 mor",
    "fiyat": 2279.05,
@@ -325,10 +353,10 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0CNTVCWLL",
    "baslik": "stanley classic legendary food jar with spork yemek termosu + kaşik 0.4 litre - pembe kuvars (rose quartz) | paslanmaz çelik",
-   "fiyat": 2258.99,
+   "fiyat": 2288.99,
    "hacim_litre": 0.4,
    "aylik_satis_rozeti": "Geçen ay 500 adetten fazla satın alındı",
    "aylik_satis_tahmini": 500,
@@ -339,7 +367,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0CNTVQNNS",
    "baslik": "stanley all day slim 20oz soğuk su termosu 0.60 litre - pembe kuvars (rose quartz) | paslanmaz çelik",
    "fiyat": 1399.0,
@@ -367,7 +395,7 @@
    "sponsorlu": 1
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0CNTWGHXP",
    "baslik": "stanley aerolight iceflow fast flow soğuk su termosu 0.60 litre - turuncu/mürdüm (tigerlily plum) | paslanmaz çelik",
    "fiyat": 1599.0,
@@ -381,7 +409,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0CNTWGHXS",
    "baslik": "stanley all day slim 20oz soğuk su termosu 0.60 litre - siyah | paslanmaz çelik",
    "fiyat": 1499.0,
@@ -390,6 +418,20 @@
    "aylik_satis_tahmini": 100,
    "yorum_sayisi": 268,
    "puan": 4.4,
+   "onceki_fiyat": null,
+   "stok_adedi": null,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0CNTWN7CH",
+   "baslik": "stanley aerolight iceflow fast flow soğuk su termosu 0.60 litre - lila | paslanmaz çelik",
+   "fiyat": 1999.0,
+   "hacim_litre": 0.6,
+   "aylik_satis_rozeti": null,
+   "aylik_satis_tahmini": null,
+   "yorum_sayisi": 202,
+   "puan": 4.5,
    "onceki_fiyat": null,
    "stok_adedi": null,
    "sponsorlu": 0
@@ -409,7 +451,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0CNTXNSRX",
    "baslik": "stanley iceflow flip straw tumbler pipetli termos su şişesi 0.89 litre - mavi (azure) | paslanmaz çelik",
    "fiyat": 2336.99,
@@ -423,21 +465,35 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0CS2LCP6X",
    "baslik": "stanley hammertone lake klasik şişe, 1,4 litre, vakum yalitimli, geniş ağiz, paslanmaz çelikten soğuk ve sicak içecekler için termos, kapakli termos, çoklu suso kapakli",
-   "fiyat": 2789.0,
+   "fiyat": 2399.0,
    "hacim_litre": 1.4,
    "aylik_satis_rozeti": null,
    "aylik_satis_tahmini": null,
    "yorum_sayisi": 8,
    "puan": 4.8,
    "onceki_fiyat": null,
-   "stok_adedi": 3,
+   "stok_adedi": 1,
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0CS4Y8RYN",
+   "baslik": "stanley 10-11882-0101 termos, 0.47 l, mavi",
+   "fiyat": 1529.0,
+   "hacim_litre": 0.47,
+   "aylik_satis_rozeti": null,
+   "aylik_satis_tahmini": null,
+   "yorum_sayisi": 7,
+   "puan": 4.6,
+   "onceki_fiyat": null,
+   "stok_adedi": 2,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0D9G3NTSN",
    "baslik": "stanley stay-hot stacking cup termos bardak 0.29 litre - siyah 2.0 | paslanmaz çelik",
    "fiyat": 1020.99,
@@ -451,7 +507,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0D9G469GD",
    "baslik": "stanley stay-hot stacking cup termos bardak 0.29 litre - krem | paslanmaz çelik",
    "fiyat": 1020.99,
@@ -479,7 +535,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0DFWW8JZN",
    "baslik": "stanley quencher h2.0 flowstate tumbler 40oz pipetli termos bardak 1.18 litre - mürdüm (plum) | paslanmaz çelik",
    "fiyat": 1799.0,
@@ -489,11 +545,11 @@
    "yorum_sayisi": 1453,
    "puan": 4.0,
    "onceki_fiyat": 2074.0,
-   "stok_adedi": 16,
+   "stok_adedi": 9,
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0DKFNVVB5",
    "baslik": "stanley classic legendary 2qt vakumlu termos 1.9 litre - mavi (hammertone lake) | paslanmaz çelik",
    "fiyat": 2858.99,
@@ -507,7 +563,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0DPXPS2F4",
    "baslik": "stanley quencher h2.0 flowstate tumbler 40oz pipetli termos bardak 1.18 litre - fuşya | paslanmaz çelik",
    "fiyat": 1599.0,
@@ -535,7 +591,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0DQLQVSJ5",
    "baslik": "stanley iceflow flip straw jug pipetli termos su şişesi 1.9 litre - pembe kuvars (rose quartz) | paslanmaz çelik",
    "fiyat": 3549.0,
@@ -577,7 +633,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0DTN1Q8Z4",
    "baslik": "stanley iceflow hizli akiş şişesi, 30 oz, siyah 2.0",
    "fiyat": 1899.0,
@@ -605,7 +661,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0DXL1PB47",
    "baslik": "stanley iceflow™ aerolight™ flip straw 2.0 36oz pipetli termos su şişesi 1.06 litre - beyaz (frost) | paslanmaz çelik",
    "fiyat": 1886.0,
@@ -633,7 +689,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0DXL2X4VF",
    "baslik": "stanley iceflow™ aerolight™ flip straw 2.0 24oz pipetli termos su şişesi 0.7 litre - pembe kuvars (rose quartz) | paslanmaz çelik",
    "fiyat": 1631.0,
@@ -647,7 +703,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0DXL44G74",
    "baslik": "stanley iceflow™ aerolight™ flip straw 2.0 24oz pipetli termos su şişesi 0.7 litre - siyah 2.0 | paslanmaz çelik",
    "fiyat": 1631.0,
@@ -658,10 +714,10 @@
    "puan": 4.2,
    "onceki_fiyat": null,
    "stok_adedi": null,
-   "sponsorlu": 0
+   "sponsorlu": 1
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0DXL4XXW9",
    "baslik": "stanley iceflow™ aerolight™ flip straw 2.0 36oz pipetli termos su şişesi 1.06 litre - pembe kuvars (rose quartz) | paslanmaz çelik",
    "fiyat": 1988.0,
@@ -689,7 +745,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0DZ71MMSY",
    "baslik": "stanley klasik vakumlu paslanmaz çelik termos 1 lt",
    "fiyat": 4598.9,
@@ -703,7 +759,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0DZ72F86D",
    "baslik": "stanley klasik vakumlu paslanmaz çelik termos 1.9 lt - black",
    "fiyat": 4999.0,
@@ -717,7 +773,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0F32NJWW4",
    "baslik": "stanley cafe to-go travel mug 8oz termos bardak 0.23 litre - pembe kuvars (rose quartz) | paslanmaz çelik",
    "fiyat": 1325.0,
@@ -731,7 +787,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0F32SHN9T",
    "baslik": "stanley cafe to-go travel mug 12oz termos bardak 0.35 litre - pembe kuvars (rose quartz) | paslanmaz çelik",
    "fiyat": 1427.0,
@@ -745,7 +801,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0F32SS1D2",
    "baslik": "stanley cafe to-go travel mug 12oz termos bardak 0.35 litre - yeşil (shale) | paslanmaz çelik",
    "fiyat": 1399.0,
@@ -773,21 +829,21 @@
    "sponsorlu": 1
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0F4XYM91N",
    "baslik": "stanley quencher h2.0 flowstate tumbler 40oz pipetli termos bardak 1.18 litre - koyu mavi (lupine) | paslanmaz çelik",
    "fiyat": 2159.1,
    "hacim_litre": 1.18,
    "aylik_satis_rozeti": null,
    "aylik_satis_tahmini": null,
-   "yorum_sayisi": 207,
-   "puan": 4.6,
+   "yorum_sayisi": 206,
+   "puan": 4.5,
    "onceki_fiyat": null,
    "stok_adedi": null,
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0F4XYM91Q",
    "baslik": "stanley quencher h2.0 flowstate tumbler 40oz pipetli termos bardak 1.18 litre - sienna | paslanmaz çelik",
    "fiyat": 1799.0,
@@ -798,10 +854,10 @@
    "puan": 4.6,
    "onceki_fiyat": 2015.91,
    "stok_adedi": null,
-   "sponsorlu": 1
+   "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0F5WVJZ82",
    "baslik": "stanley the aerolight transit mug 20oz termos 0.60 litre - pembe kuvars (rose quartz) | paslanmaz çelik",
    "fiyat": 1638.3,
@@ -812,10 +868,10 @@
    "puan": 4.3,
    "onceki_fiyat": null,
    "stok_adedi": null,
-   "sponsorlu": 0
+   "sponsorlu": 1
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0F5WYQTDB",
    "baslik": "stanley adventure stacking pint vakumlu soğuk içecek bardaği, pembe, 0.47 litre",
    "fiyat": 949.0,
@@ -829,7 +885,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0F5WZN97R",
    "baslik": "stanley the aerolight transit mug 20oz termos 0.60 litre - gri (ash) | paslanmaz çelik",
    "fiyat": 2010.0,
@@ -857,7 +913,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0F5X1JCM5",
    "baslik": "stanley the stay hot camp mug, 0.35 l, krem",
    "fiyat": 1889.1,
@@ -871,7 +927,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0F5X3QH1H",
    "baslik": "stanley iceflow™ aerolight™ flip straw 2.0 24oz pipetli termos su şişesi 0.7 litre - mavi (azure) | paslanmaz çelik",
    "fiyat": 1499.0,
@@ -885,7 +941,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0F5X3TN41",
    "baslik": "stanley the aerolight transit mug 20oz termos 0.60 litre - parlak krem | paslanmaz çelik",
    "fiyat": 1784.0,
@@ -899,10 +955,10 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0F7RV2Y29",
    "baslik": "stanley the aerolight transit mug 16oz termos 0.47 litre - pembe kuvars 2.0 (rose quartz) | paslanmaz çelik",
-   "fiyat": 1980.99,
+   "fiyat": 1958.99,
    "hacim_litre": 0.47,
    "aylik_satis_rozeti": "Geçen ay 600 adetten fazla satın alındı",
    "aylik_satis_tahmini": 600,
@@ -913,7 +969,21 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0F7RX7HVN",
+   "baslik": "stanley the aerolight transit mug 16oz termos 0.47 litre - gri (ash) | paslanmaz çelik",
+   "fiyat": 1683.0,
+   "hacim_litre": 0.47,
+   "aylik_satis_rozeti": "Geçen ay 1 B adetten fazla satın alındı",
+   "aylik_satis_tahmini": 1000,
+   "yorum_sayisi": 364,
+   "puan": 4.2,
+   "onceki_fiyat": null,
+   "stok_adedi": 1,
+   "sponsorlu": 1
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0F7RXG5LG",
    "baslik": "stanley the aerolight transit mug 16oz termos 0.47 litre - kiraz çiçeği (cherry blossom) | paslanmaz çelik",
    "fiyat": 2069.1,
@@ -927,7 +997,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0F8C6GHMJ",
    "baslik": "stanley the aerolight transit mug termos bardak, mercan (hot coral), 0.35 litre",
    "fiyat": 2448.4,
@@ -941,7 +1011,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0F8CT9D6M",
    "baslik": "stanley quencher pipetli termos bardak, sari (pomelo), 1.18 litre",
    "fiyat": 1799.0,
@@ -955,7 +1025,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0F8CT9P9Z",
    "baslik": "stanley quencher pipetli termos bardak, ortanca (hydrangea), 1.18 litre",
    "fiyat": 1799.0,
@@ -969,7 +1039,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0F9NX2N5J",
    "baslik": "stanley iceflow flip straw tumbler pipetli termos bardak, 0.60 litre, pembe kuvars (rose quartz)",
    "fiyat": 2049.0,
@@ -983,7 +1053,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0F9NYNB4Q",
    "baslik": "stanley the ice flow flp straw termos, 0.59 l, eflatun",
    "fiyat": 2499.0,
@@ -997,7 +1067,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FB7S685K",
    "baslik": "stanley the iceflow flip straw 2.0 tumbler 0.89l / 30oz termos, ash",
    "fiyat": 2384.1,
@@ -1011,7 +1081,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FB8TK8JK",
    "baslik": "stanley iceflow flip straw tumbler pipetli termos su şişesi 0.89 litre - beyaz (frost) | paslanmaz çelik",
    "fiyat": 1733.0,
@@ -1025,7 +1095,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FBMG1QT2",
    "baslik": "stanley iceflow flip straw tumbler pipetli termos su şişesi 0.89 litre - pembe kuvars 2.0 (rose quartz) | paslanmaz çelik",
    "fiyat": 2399.0,
@@ -1039,7 +1109,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FBWRST9L",
    "baslik": "stanley the aerolight transit mug 12oz termos 0.35 litre - kiraz çiçeği (cherry blossom) | paslanmaz çelik",
    "fiyat": 1916.1,
@@ -1053,7 +1123,35 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0FFJHY9XK",
+   "baslik": "stanley iceflow aerolight flip straw 2.0 pipetli su şişesi, lacivert (twilight), 1.06 litre",
+   "fiyat": 1999.0,
+   "hacim_litre": 1.06,
+   "aylik_satis_rozeti": null,
+   "aylik_satis_tahmini": null,
+   "yorum_sayisi": 24,
+   "puan": 4.0,
+   "onceki_fiyat": 2375.12,
+   "stok_adedi": null,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0FG7PTC6X",
+   "baslik": "stanley adventure soğuk içecek bardaği, 0.47 l, lacivert",
+   "fiyat": 1307.3,
+   "hacim_litre": 0.47,
+   "aylik_satis_rozeti": null,
+   "aylik_satis_tahmini": null,
+   "yorum_sayisi": 6,
+   "puan": 5.0,
+   "onceki_fiyat": null,
+   "stok_adedi": null,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FGJWK9L6",
    "baslik": "stanley cafe to-go travel mug 12oz termos bardak 0.35 litre - siyah 2.0 | paslanmaz çelik",
    "fiyat": 1768.99,
@@ -1067,7 +1165,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FJRHG4W7",
    "baslik": "stanley the fall refresh quencher h2.o flowstate™ tumbler i 40 oz (1,18 l) camel pipetli termos",
    "fiyat": 4435.0,
@@ -1081,7 +1179,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FKC3G34M",
    "baslik": "stanley adventure easy carry kamp buzluğu 15.1 litre - haki (dried pine)",
    "fiyat": 6299.0,
@@ -1095,7 +1193,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FKGXM4VL",
    "baslik": "stanley cafe to-go travel mug termos bardak, haki (dried pine), 0.35 litre",
    "fiyat": 1727.28,
@@ -1109,7 +1207,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FKH6CFLV",
    "baslik": "stanley klasik efsanevi şişe kül 0.75l",
    "fiyat": 3499.0,
@@ -1123,7 +1221,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FL28VYCC",
    "baslik": "stanley adventure to-go termos 0.75 litre - beyaz (frost) | paslanmaz çelik",
    "fiyat": 2299.0,
@@ -1165,7 +1263,21 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0FLDPJQLF",
+   "baslik": "stanley the iceflow™ twist & flip 24oz termos su şişesi 0.7 litre - mavi (azure) | paslanmaz çelik",
+   "fiyat": 1799.0,
+   "hacim_litre": 0.71,
+   "aylik_satis_rozeti": null,
+   "aylik_satis_tahmini": null,
+   "yorum_sayisi": 50,
+   "puan": 4.3,
+   "onceki_fiyat": null,
+   "stok_adedi": null,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FLF11K3C",
    "baslik": "stanley wellspring termos su şişesi 0.7 litre - beyaz (frost) | paslanmaz çelik",
    "fiyat": 1529.0,
@@ -1179,7 +1291,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FLF2VKL2",
    "baslik": "stanley classic legendary vakumlu çelik termos, 1.4 l",
    "fiyat": 2192.0,
@@ -1193,7 +1305,7 @@
    "sponsorlu": 1
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FLF4CR8H",
    "baslik": "stanley wellspring termos su şişesi 0.7 litre - pembe kuvars (rose quartz) | paslanmaz çelik",
    "fiyat": 1529.0,
@@ -1207,7 +1319,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FLF6YY5R",
    "baslik": "stanley adventure to-go termos 0.75 litre - yeşil (hammertone green) | paslanmaz çelik",
    "fiyat": 2299.0,
@@ -1221,7 +1333,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FLF8Z3VR",
    "baslik": "stanley adventure to-go food jar 12oz yemek termosu 0.35 litre - yeşil (hammertone green) | paslanmaz çelik",
    "fiyat": 1599.0,
@@ -1235,7 +1347,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FM8JHMVP",
    "baslik": "stanley the iceflow™ twist & flip 16oz termos su şişesi 0.47 litre - pembe kuvars (rose quartz) | paslanmaz çelik",
    "fiyat": 1427.0,
@@ -1249,7 +1361,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FM8LXT1X",
    "baslik": "stanley the iceflow™ twist & flip 16oz termos su şişesi 0.47 litre - yeşil (shale) | paslanmaz çelik",
    "fiyat": 1399.0,
@@ -1263,7 +1375,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FM8PWLXT",
    "baslik": "stanley the iceflow™ twist & flip 16oz termos su şişesi 0.47 litre - lila | paslanmaz çelik",
    "fiyat": 1399.0,
@@ -1277,21 +1389,21 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FP4XN8MN",
    "baslik": "stanley iceflow flip straw tumbler pipetli termos su şişesi 0.89 litre - lila | paslanmaz çelik",
-   "fiyat": 1799.0,
+   "fiyat": 2362.13,
    "hacim_litre": 0.89,
    "aylik_satis_rozeti": "Geçen ay 600 adetten fazla satın alındı",
    "aylik_satis_tahmini": 600,
    "yorum_sayisi": 8208,
    "puan": 4.4,
-   "onceki_fiyat": 2339.0,
-   "stok_adedi": 13,
+   "onceki_fiyat": null,
+   "stok_adedi": 1,
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FPGS2V3G",
    "baslik": "stanley quencher h2.0 flowstate tumbler 40oz pipetli termos bardak 1.18 litre - pastel turuncu (orange cream) | paslanmaz çelik",
    "fiyat": 1749.0,
@@ -1302,10 +1414,10 @@
    "puan": 4.4,
    "onceki_fiyat": 1999.0,
    "stok_adedi": null,
-   "sponsorlu": 1
+   "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FPGS4TZL",
    "baslik": "stanley quencher h2.0 flowstate tumbler 30oz pipetli termos bardak 0.89 litre - mavi (azure) | paslanmaz çelik",
    "fiyat": 1744.99,
@@ -1319,7 +1431,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FQC76K3V",
    "baslik": "stanley iceflow flip straw tumbler pipetli termos bardak, 0.60 litre, lacivert (twilight)",
    "fiyat": 2249.0,
@@ -1333,7 +1445,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FQJXMT62",
    "baslik": "stanley iceflow™ aerolight™ flip straw 2.0 16oz pipetli termos su şişesi 0.47 litre - goldenrod coral | paslanmaz çelik",
    "fiyat": 1299.0,
@@ -1347,7 +1459,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FQJYBNHQ",
    "baslik": "stanley iceflow™ aerolight™ flip straw 2.0 16oz pipetli termos su şişesi 0.47 litre - mavi (azure) | paslanmaz çelik",
    "fiyat": 1299.0,
@@ -1361,7 +1473,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FQJZ76XV",
    "baslik": "stanley iceflow™ aerolight™ flip straw 2.0 16oz pipetli termos su şişesi 0.47 litre - pembe kuvars (rose quartz) | paslanmaz çelik",
    "fiyat": 1325.0,
@@ -1375,7 +1487,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FQK1NBKX",
    "baslik": "stanley iceflow™ aerolight™ flip straw 2.0 24oz pipetli termos su şişesi 0.7 litre - goldenrod coral | paslanmaz çelik",
    "fiyat": 1599.0,
@@ -1389,7 +1501,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FQK23PWJ",
    "baslik": "stanley iceflow™ aerolight™ flip straw 2.0 16oz pipetli termos su şişesi 0.47 litre - beyaz (frost) | paslanmaz çelik",
    "fiyat": 1325.0,
@@ -1403,7 +1515,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FQK4FF3M",
    "baslik": "stanley iceflow™ aerolight™ flip straw 2.0 16oz pipetli termos su şişesi 0.47 litre - violet blossom | paslanmaz çelik",
    "fiyat": 2499.0,
@@ -1417,7 +1529,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FQN84DCP",
    "baslik": "stanley easy carry tekerlekli kamp buzluğu 47.3 litre - pembe kuvars (rose quartz)",
    "fiyat": 21099.0,
@@ -1428,6 +1540,20 @@
    "puan": null,
    "onceki_fiyat": 23499.0,
    "stok_adedi": null,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0FQP7BCYY",
+   "baslik": "stanley the iceflow twist flip termos 0.47 lt | turuncu",
+   "fiyat": 1758.0,
+   "hacim_litre": 0.47,
+   "aylik_satis_rozeti": null,
+   "aylik_satis_tahmini": null,
+   "yorum_sayisi": 1,
+   "puan": 5.0,
+   "onceki_fiyat": 1949.25,
+   "stok_adedi": 1,
    "sponsorlu": 0
   },
   {
@@ -1445,7 +1571,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FQPKJR7D",
    "baslik": "stanley iceflow™ aerolight™ flip straw 2.0 36oz pipetli termos su şişesi 1.06 litre - goldenrod coral | paslanmaz çelik",
    "fiyat": 1999.0,
@@ -1459,7 +1585,21 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0FQPRRW2N",
+   "baslik": "stanley the aerolight transit mug 16oz termos 0.47 litre - goldenrod coral | paslanmaz çelik",
+   "fiyat": 2049.0,
+   "hacim_litre": 0.47,
+   "aylik_satis_rozeti": "Geçen ay 50 adetten fazla satın alındı",
+   "aylik_satis_tahmini": 50,
+   "yorum_sayisi": 44,
+   "puan": 3.8,
+   "onceki_fiyat": null,
+   "stok_adedi": 13,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FQPS56QK",
    "baslik": "stanley the aerolight transit mug 16oz termos 0.47 litre - violet blossom | paslanmaz çelik",
    "fiyat": 1682.0,
@@ -1473,7 +1613,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FQV5L818",
    "baslik": "stanley the everyday camp mug 0.35l / 12oz 10-09366-338 pembe",
    "fiyat": 1999.0,
@@ -1487,7 +1627,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FQV6YNJJ",
    "baslik": "stanley the aerolight transit mug 12oz termos 0.35 litre - violet blossom | paslanmaz çelik",
    "fiyat": 1478.0,
@@ -1501,7 +1641,21 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0FQV7VX65",
+   "baslik": "stanley the aerolight transit mug 12oz termos 0.35 litre - goldenrod coral | paslanmaz çelik",
+   "fiyat": 1749.0,
+   "hacim_litre": 0.36,
+   "aylik_satis_rozeti": null,
+   "aylik_satis_tahmini": null,
+   "yorum_sayisi": 24,
+   "puan": 3.6,
+   "onceki_fiyat": null,
+   "stok_adedi": 8,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FQV8GM9D",
    "baslik": "stanley classic legendary 1.5qt vakumlu termos 1.4 litre - siyah 2.0 | paslanmaz çelik",
    "fiyat": 2149.0,
@@ -1515,7 +1669,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FQV9KH2W",
    "baslik": "stanley classic legendary 1.5qt vakumlu termos 1.4 litre - hammertone lake | paslanmaz çelik",
    "fiyat": 2519.1,
@@ -1543,7 +1697,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FQVZ8CVR",
    "baslik": "stanley classic legendary 1.0qt vakumlu termos 0.94 litre - siyah 2.0 | paslanmaz çelik",
    "fiyat": 2475.0,
@@ -1571,10 +1725,10 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FRFVLKGQ",
    "baslik": "stanley wellspring termos su şişesi 0.7 litre - siyah 2.0 | paslanmaz çelik",
-   "fiyat": 2139.0,
+   "fiyat": 2134.0,
    "hacim_litre": 0.7,
    "aylik_satis_rozeti": "Geçen ay 50 adetten fazla satın alındı",
    "aylik_satis_tahmini": 50,
@@ -1585,7 +1739,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FRSGHRN2",
    "baslik": "stanley iceflow™ aerolight™ flip straw 2.0 16oz pipetli termos su şişesi 0.47 litre - indigo gloss | paslanmaz çelik",
    "fiyat": 1294.1,
@@ -1599,7 +1753,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FS7LP4BP",
    "baslik": "stanley quencher h2.0 flowstate tumbler 40oz pipetli termos bardak 1.18 litre - apricot court geo | paslanmaz çelik",
    "fiyat": 1599.0,
@@ -1613,7 +1767,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FSG69PRP",
    "baslik": "stanley quencher h2.0 flowstate tumbler 30oz pipetli termos bardak 0.89 litre - sari (pomelo) | paslanmaz çelik",
    "fiyat": 2069.1,
@@ -1627,7 +1781,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FSS4QR46",
    "baslik": "stanley the aerolight transit mug 16oz termos 0.47 litre - lila | paslanmaz çelik",
    "fiyat": 2570.0,
@@ -1637,11 +1791,11 @@
    "yorum_sayisi": 17,
    "puan": 4.4,
    "onceki_fiyat": null,
-   "stok_adedi": 1,
+   "stok_adedi": 2,
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FSS4R7BT",
    "baslik": "stanley the aerolight transit mug 12oz termos 0.35 litre - yeşil (shale) | paslanmaz çelik",
    "fiyat": 2014.98,
@@ -1651,25 +1805,25 @@
    "yorum_sayisi": 67,
    "puan": 4.4,
    "onceki_fiyat": null,
-   "stok_adedi": 20,
+   "stok_adedi": 18,
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FSSP6424",
    "baslik": "stanley the aerolight transit mug 12oz termos 0.35 litre - lila | paslanmaz çelik",
-   "fiyat": 2263.99,
+   "fiyat": 2216.0,
    "hacim_litre": 0.36,
    "aylik_satis_rozeti": "Geçen ay 400 adetten fazla satın alındı",
    "aylik_satis_tahmini": 400,
    "yorum_sayisi": 219,
    "puan": 4.2,
    "onceki_fiyat": null,
-   "stok_adedi": 6,
+   "stok_adedi": 3,
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FT1TXMF4",
    "baslik": "stanley quencher h2.0 flowstate tumbler 30oz pipetli termos bardak 0.89 litre - ortanca (hydrangea) | paslanmaz çelik",
    "fiyat": 2249.1,
@@ -1683,7 +1837,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FTM8JQY1",
    "baslik": "stanley the aerolight transit mug 12oz termos 0.35 litre - kömür gri (charcoal) | paslanmaz çelik",
    "fiyat": 1999.0,
@@ -1697,7 +1851,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FTZDKVTR",
    "baslik": "stanley 10-12486-099 termos, 1.18 l, krem",
    "fiyat": 2579.0,
@@ -1711,7 +1865,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FTZK4LL3",
    "baslik": "stanley quencher pipetli termos bardak, lacivert (twilight), 1.18 litre",
    "fiyat": 2226.69,
@@ -1723,6 +1877,20 @@
    "onceki_fiyat": null,
    "stok_adedi": null,
    "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0FX37NSYB",
+   "baslik": "stanley iceflow™ aerolight™ flip straw 2.0 36oz pipetli termos su şişesi 1.06 litre - lila | paslanmaz çelik",
+   "fiyat": 1999.0,
+   "hacim_litre": 1.07,
+   "aylik_satis_rozeti": "Geçen ay 50 adetten fazla satın alındı",
+   "aylik_satis_tahmini": 50,
+   "yorum_sayisi": 40,
+   "puan": 3.9,
+   "onceki_fiyat": 2624.25,
+   "stok_adedi": null,
+   "sponsorlu": 1
   },
   {
    "tarih": "2026-12-16 22:56:25",
@@ -1767,7 +1935,21 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0FZVJ9KW8",
+   "baslik": "stanley iceflow™ aerolight™ flip straw 2.0 36oz pipetli termos su şişesi 1.06 litre - cobalt chartreuse | paslanmaz çelik",
+   "fiyat": 1999.0,
+   "hacim_litre": 1.07,
+   "aylik_satis_rozeti": null,
+   "aylik_satis_tahmini": null,
+   "yorum_sayisi": 4,
+   "puan": 5.0,
+   "onceki_fiyat": 2699.0,
+   "stok_adedi": null,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FZVJK7JK",
    "baslik": "stanley adventure to-go termos 0.75 litre - siyah 2.0 | paslanmaz çelik",
    "fiyat": 2699.0,
@@ -1781,7 +1963,21 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0FZVKLZ6K",
+   "baslik": "stanley julienne termos çanta 7 litre - pembe kuvars (rose quartz)",
+   "fiyat": 5599.0,
+   "hacim_litre": 7.0,
+   "aylik_satis_rozeti": null,
+   "aylik_satis_tahmini": null,
+   "yorum_sayisi": 36,
+   "puan": 4.4,
+   "onceki_fiyat": 6749.25,
+   "stok_adedi": null,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FZVL9G83",
    "baslik": "stanley classic legendary 2qt vakumlu termos 1.9 litre - siyah | paslanmaz çelik",
    "fiyat": 3374.33,
@@ -1791,11 +1987,11 @@
    "yorum_sayisi": 11,
    "puan": 4.6,
    "onceki_fiyat": null,
-   "stok_adedi": null,
+   "stok_adedi": 1,
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FZVLN716",
    "baslik": "stanley iceflow™ aerolight™ flip straw 2.0 16oz pipetli termos su şişesi 0.47 litre - cobalt chartreuse | paslanmaz çelik",
    "fiyat": 1994.05,
@@ -1837,7 +2033,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FZVMX4N7",
    "baslik": "stanley quencher h2.0 flowstate tumbler 40oz pipetli termos bardak 1.18 litre - orange sherbet | paslanmaz çelik",
    "fiyat": 1599.0,
@@ -1851,7 +2047,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FZVN87KD",
    "baslik": "stanley 10-13061-011 termos, 0.59 l, siyah",
    "fiyat": 1977.08,
@@ -1865,7 +2061,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FZVNJVHP",
    "baslik": "stanley iceflow™ aerolight™ flip straw 2.0 24oz pipetli termos su şişesi 0.7 litre - cobalt chartreuse | paslanmaz çelik",
    "fiyat": 1631.0,
@@ -1876,10 +2072,10 @@
    "puan": 4.1,
    "onceki_fiyat": null,
    "stok_adedi": null,
-   "sponsorlu": 0
+   "sponsorlu": 1
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FZVP4JW8",
    "baslik": "stanley the transit fliptop mug 16oz termos 0.47 litre - siyah 2.0 | paslanmaz çelik",
    "fiyat": 1750.15,
@@ -1893,7 +2089,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FZVP4XXR",
    "baslik": "stanley the transit fliptop mug 16oz termos 0.47 litre - pembe kuvars (rose quartz) | paslanmaz çelik",
    "fiyat": 1682.0,
@@ -1921,7 +2117,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FZVPYDVC",
    "baslik": "stanley iceflow™ aerolight™ flip straw 2.0 36oz pipetli termos su şişesi 1.01 litre - orange sherbet | paslanmaz çelik",
    "fiyat": 1699.0,
@@ -1935,7 +2131,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FZVR3F3V",
    "baslik": "stanley the transit fliptop mug 12oz termos 0.35 litre - siyah 2.0 | paslanmaz çelik",
    "fiyat": 1580.0,
@@ -1949,7 +2145,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FZVR59KL",
    "baslik": "stanley classic legendary 1.0qt vakumlu termos 0.94 litre - hammertone rose quartz | paslanmaz çelik",
    "fiyat": 2449.0,
@@ -1991,7 +2187,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FZVSKD5C",
    "baslik": "stanley the transit fliptop mug 16oz termos 0.47 litre - yeşil (hammertone green) | paslanmaz çelik",
    "fiyat": 1699.0,
@@ -2019,7 +2215,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FZVT6Q6Q",
    "baslik": "stanley cafe to-go travel mug 16oz termos bardak 0.47 litre - siyah 2.0 | paslanmaz çelik",
    "fiyat": 1631.0,
@@ -2033,7 +2229,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FZVT9QD6",
    "baslik": "stanley fast-flow water jug jug 7.5 litre - siyah 2.0",
    "fiyat": 3799.0,
@@ -2047,7 +2243,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FZVVQDBF",
    "baslik": "stanley the transit fliptop mug 12oz termos 0.35 litre - yeşil (hammertone green) | paslanmaz çelik",
    "fiyat": 1570.0,
@@ -2061,7 +2257,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FZVVTVZ8",
    "baslik": "stanley 10-13061-014 termos, 0.59 l, pembe",
    "fiyat": 1899.0,
@@ -2075,7 +2271,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FZVVW6VQ",
    "baslik": "stanley classic legendary 2.5qt vakumlu termos 2.3 litre - siyah | paslanmaz çelik",
    "fiyat": 2855.0,
@@ -2086,10 +2282,24 @@
    "puan": 3.9,
    "onceki_fiyat": null,
    "stok_adedi": null,
-   "sponsorlu": 1
+   "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0FZVW3QPH",
+   "baslik": "stanley cafe to-go travel mug 16oz termos bardak 0.47 litre - pembe kuvars (rose quartz) | paslanmaz çelik",
+   "fiyat": 1842.3,
+   "hacim_litre": 0.47,
+   "aylik_satis_rozeti": "Geçen ay 100 adetten fazla satın alındı",
+   "aylik_satis_tahmini": 100,
+   "yorum_sayisi": 46,
+   "puan": 3.6,
+   "onceki_fiyat": null,
+   "stok_adedi": null,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FZVW7M4P",
    "baslik": "stanley iceflow flip straw jug pipetli termos su şişesi 1.9 litre - siyah 2.0 | paslanmaz çelik",
    "fiyat": 3549.0,
@@ -2103,7 +2313,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FZVX21JK",
    "baslik": "stanley iceflow flip straw tumbler pipetli termos su şişesi 0.89 litre - krem | paslanmaz çelik",
    "fiyat": 1631.0,
@@ -2114,10 +2324,10 @@
    "puan": 4.4,
    "onceki_fiyat": null,
    "stok_adedi": null,
-   "sponsorlu": 0
+   "sponsorlu": 1
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0FZW17RZK",
    "baslik": "stanley iceflow™ aerolight™ flip straw 2.0 24oz pipetli termos su şişesi 0.7 litre - orange sherbet | paslanmaz çelik",
    "fiyat": 1388.48,
@@ -2131,7 +2341,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0G25G9S3F",
    "baslik": "stanley iceflow™ aerolight™ flip straw 2.0 24oz pipetli termos su şişesi 0.7 litre - yeşil (shale) | paslanmaz çelik",
    "fiyat": 1599.0,
@@ -2145,7 +2355,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0G2YVKF16",
    "baslik": "stanley iceflow™ aerolight™ flip straw 2.0 24oz pipetli termos su şişesi 0.7 litre - pacific hypergrip | paslanmaz çelik",
    "fiyat": 1599.0,
@@ -2159,7 +2369,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0G2YVPBP3",
    "baslik": "stanley fresh-to-table kapakli kase 0.94 litre - beyaz (frost) | paslanmaz çelik",
    "fiyat": 2599.0,
@@ -2173,7 +2383,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0G2Z36HB1",
    "baslik": "stanley the iceflow™ twist & flip 24oz termos su şişesi 0.7 litre - peach rose | paslanmaz çelik",
    "fiyat": 1599.0,
@@ -2187,7 +2397,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0G5GZYT6F",
    "baslik": "stanley the quencher pro tour pipetli termos, 1.18 l, sari",
    "fiyat": 2499.0,
@@ -2201,7 +2411,35 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0G5QPFJZY",
+   "baslik": "stanley quencher h2.0 flowstate tumbler 40oz pipetli termos bardak 1.18 litre - stone | paslanmaz çelik",
+   "fiyat": 1799.0,
+   "hacim_litre": 1.18,
+   "aylik_satis_rozeti": "Geçen ay 50 adetten fazla satın alındı",
+   "aylik_satis_tahmini": 50,
+   "yorum_sayisi": 2,
+   "puan": 3.4,
+   "onceki_fiyat": 2999.0,
+   "stok_adedi": null,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0GBVW961B",
+   "baslik": "stanley legendary food jar spork termos, 0.40 l, yeşil",
+   "fiyat": 2490.0,
+   "hacim_litre": 0.4,
+   "aylik_satis_rozeti": null,
+   "aylik_satis_tahmini": null,
+   "yorum_sayisi": 6,
+   "puan": 5.0,
+   "onceki_fiyat": 2614.99,
+   "stok_adedi": 5,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0GBX4JQRJ",
    "baslik": "stanley quencher h2.0 flowstate tumbler 40oz pipetli termos bardak 1.18 litre - pistachio | paslanmaz çelik",
    "fiyat": 1599.0,
@@ -2215,7 +2453,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0GBXNGQT5",
    "baslik": "stanley quencher h2.0 flowstate tumbler 40oz pipetli termos bardak 1.18 litre - cranberry | paslanmaz çelik",
    "fiyat": 2999.0,
@@ -2229,7 +2467,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0GCS42ZSB",
    "baslik": "stanley quencher h2.0 flowstate tumbler 40oz pipetli termos bardak 1.18 litre - violet blossom | paslanmaz çelik",
    "fiyat": 1599.0,
@@ -2243,7 +2481,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0GGJVFXYK",
    "baslik": "stanley buz akişi bottle flip straw 2.0 pipetli termos bardak 0.7l şeftali gülü, 10112830511",
    "fiyat": 1994.05,
@@ -2257,7 +2495,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0GGPRS84D",
    "baslik": "stanley quencher h2.0 flowstate tumbler 20oz pipetli termos bardak 0.60 litre - dew drop | paslanmaz çelik",
    "fiyat": 2064.6,
@@ -2271,7 +2509,35 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0GGTDY41B",
+   "baslik": "stanley classic wellspring bottle 0,70 lt (24 oz) - hammertone green",
+   "fiyat": 2199.0,
+   "hacim_litre": 0.7,
+   "aylik_satis_rozeti": null,
+   "aylik_satis_tahmini": null,
+   "yorum_sayisi": 9,
+   "puan": 4.6,
+   "onceki_fiyat": null,
+   "stok_adedi": 3,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0GGV4DWPG",
+   "baslik": "stanley 10-11353-0111 termos, 0.40 l, şeftali",
+   "fiyat": 2465.66,
+   "hacim_litre": 0.4,
+   "aylik_satis_rozeti": null,
+   "aylik_satis_tahmini": null,
+   "yorum_sayisi": 18,
+   "puan": 4.2,
+   "onceki_fiyat": null,
+   "stok_adedi": 2,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0GH1Z6MKM",
    "baslik": "stanley the everyday suburban mug 0.71l termos kupa 10-13854-0083 yeşil",
    "fiyat": 2724.89,
@@ -2282,6 +2548,20 @@
    "puan": null,
    "onceki_fiyat": null,
    "stok_adedi": 3,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0GH24P1TJ",
+   "baslik": "stanley stanley the cafe to-go termos bardak 0,35 lt klasik termos 10-21325-0005 mavi",
+   "fiyat": 2069.1,
+   "hacim_litre": 0.35,
+   "aylik_satis_rozeti": null,
+   "aylik_satis_tahmini": null,
+   "yorum_sayisi": null,
+   "puan": null,
+   "onceki_fiyat": null,
+   "stok_adedi": 2,
    "sponsorlu": 0
   },
   {
@@ -2299,7 +2579,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0GKM17RD3",
    "baslik": "stanley the quencher protour flip straw termos 0,60 l pipetli termos 10-12484-098 pembe",
    "fiyat": 2024.33,
@@ -2313,7 +2593,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0GL1XJB65",
    "baslik": "stanley cafe to-go travel mug 8oz termos bardak 0.23 litre - violet blossom | paslanmaz çelik",
    "fiyat": 1299.0,
@@ -2323,11 +2603,11 @@
    "yorum_sayisi": 3,
    "puan": 5.0,
    "onceki_fiyat": 1499.0,
-   "stok_adedi": 12,
+   "stok_adedi": 11,
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0GLFTSRWZ",
    "baslik": "stanley quencher h2.0 flowstate tumbler 40oz pipetli termos bardak 1.18 litre - goldenrod coral | paslanmaz çelik",
    "fiyat": 1449.0,
@@ -2341,7 +2621,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0GQH74G18",
    "baslik": "stanley quencher h2.0 flowstate tumbler 40oz pipetli termos bardak 1.18 litre - indigo | paslanmaz çelik",
    "fiyat": 2695.0,
@@ -2355,7 +2635,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0GS351BS6",
    "baslik": "stanley the quencher h2.o flowstate tumbler 1.18l pipetli termos 10-10824-992 siyah",
    "fiyat": 3199.2,
@@ -2369,7 +2649,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0GTMSV1ZB",
    "baslik": "stanley 10-11882-042 termos, 0.47 l, kizilcik",
    "fiyat": 1529.0,
@@ -2383,7 +2663,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0GTR24FDF",
    "baslik": "stanley quencher pipetli termos bardak 0,60 lt-10-12817-325",
    "fiyat": 3233.02,
@@ -2397,7 +2677,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0GTRQ1V4V",
    "baslik": "stanley the quencher h2.0 fluted tumbler 1.18l pipetli termos 10-13002-0132 siyah",
    "fiyat": 3364.15,
@@ -2411,7 +2691,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0GVZ5TRR3",
    "baslik": "stanley the iceflow flip straw 2.0 tumbler 0.89l pipetli termos 10-13424-0225kahverengi",
    "fiyat": 5500.0,
@@ -2425,7 +2705,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0GW4M9WW1",
    "baslik": "stanley the transit fliptop mug 0.59l peach rose pembe termos mug, tycfabcd9ac9fcbae92746100",
    "fiyat": 2041.55,
@@ -2439,7 +2719,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0GWQQJD7D",
    "baslik": "stanley the transit fliptop mug 0.47l klasik termos 10-13062-015 lacivert",
    "fiyat": 1989.0,
@@ -2449,11 +2729,11 @@
    "yorum_sayisi": 5,
    "puan": 5.0,
    "onceki_fiyat": null,
-   "stok_adedi": null,
+   "stok_adedi": 4,
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0GWQVSGQX",
    "baslik": "stanley the transit fliptop mug 0.35l klasik termos 10-13063-015 lacivert",
    "fiyat": 1789.0,
@@ -2467,7 +2747,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0GWQYT6JR",
    "baslik": "stanley the easy-fill wide mouth flask 0.23l cep matarasi 10-00837-0071 siyah",
    "fiyat": 1646.1,
@@ -2478,6 +2758,20 @@
    "puan": null,
    "onceki_fiyat": null,
    "stok_adedi": 8,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0GWQZBPTN",
+   "baslik": "stanley the transit fliptop mug 0.47l klasik termos 10-13062-0056 mavi",
+   "fiyat": 1801.2,
+   "hacim_litre": 0.47,
+   "aylik_satis_rozeti": null,
+   "aylik_satis_tahmini": null,
+   "yorum_sayisi": 4,
+   "puan": 4.7,
+   "onceki_fiyat": 1878.99,
+   "stok_adedi": 15,
    "sponsorlu": 0
   },
   {
@@ -2495,7 +2789,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0GWR29TRG",
    "baslik": "stanley the transit fliptop mug 0.35l klasik termos 10-13063-020 yeşil",
    "fiyat": 1703.2,
@@ -2509,7 +2803,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0GWR3CJ77",
    "baslik": "stanley the transit fliptop mug 0.35l yeşil termos, 10-13063-0046",
    "fiyat": 1499.0,
@@ -2519,7 +2813,7 @@
    "yorum_sayisi": 2,
    "puan": 5.0,
    "onceki_fiyat": 1549.0,
-   "stok_adedi": 20,
+   "stok_adedi": 16,
    "sponsorlu": 0
   },
   {
@@ -2537,7 +2831,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0GY4K1XWK",
    "baslik": "stanley wellspring 0.7 lt termos bardak-10-13111-0103",
    "fiyat": 1899.0,
@@ -2551,7 +2845,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0GYZKVSZT",
    "baslik": "stanley the aerolight transit mug 16oz termos 0.47 litre - butter gloss | paslanmaz çelik",
    "fiyat": 2099.99,
@@ -2565,7 +2859,35 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0H18BF23Q",
+   "baslik": "stanley the iceflow flip straw 2.0 tumbler 0.60l pipetli termos 10-13425-0141 pembe",
+   "fiyat": 2241.0,
+   "hacim_litre": 0.6,
+   "aylik_satis_rozeti": null,
+   "aylik_satis_tahmini": null,
+   "yorum_sayisi": 7,
+   "puan": 4.8,
+   "onceki_fiyat": null,
+   "stok_adedi": 5,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0H18Q547B",
+   "baslik": "stanley the quencher protour flip straw tumbler 1.18l pipetli termos 10-12486-0665 pembe",
+   "fiyat": 2599.0,
+   "hacim_litre": 1.18,
+   "aylik_satis_rozeti": null,
+   "aylik_satis_tahmini": null,
+   "yorum_sayisi": 1,
+   "puan": 5.0,
+   "onceki_fiyat": null,
+   "stok_adedi": null,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0H1N6DBYL",
    "baslik": "stanley 10-13063-013 termos, 0.35 l, krem",
    "fiyat": 1649.0,
@@ -2579,7 +2901,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0H373ZTQY",
    "baslik": "stanley adventure büyük tutuşlu bira bardaği kül 0,71l",
    "fiyat": 1849.0,
@@ -2593,7 +2915,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0H41HMCMN",
    "baslik": "stanley the quencher protour flip beyaz termos 0.59l, 5003378813",
    "fiyat": 2079.09,
@@ -2635,7 +2957,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0H4W55SZ2",
    "baslik": "stanley quencher h2.0 flowstate tumbler 40oz pipetli termos bardak 1.18 litre - kömür gri (charcoal) | paslanmaz çelik",
    "fiyat": 1799.0,
@@ -2649,7 +2971,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0H6QC9B5P",
    "baslik": "stanley the transit fliptop mug 0.47l pembe termos, 10-13062-0050",
    "fiyat": 1889.1,
@@ -2663,7 +2985,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HCCQFN5Q",
    "baslik": "stanley quencher h2.0 flowstate tumbler 40oz pipetli termos bardak 1.18 litre - purple umbra | paslanmaz çelik",
    "fiyat": 1599.0,
@@ -2677,7 +2999,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HCCQV4CN",
    "baslik": "stanley adventure stacking pint vakumlu soğuk içecek bardaği 0.47 litre - peach whip gloss | paslanmaz çelik",
    "fiyat": 999.0,
@@ -2691,7 +3013,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HCCZ46C3",
    "baslik": "stanley fresh-to-table kapakli kase 0.47 litre - beyaz (frost) | paslanmaz çelik",
    "fiyat": 1999.0,
@@ -2701,11 +3023,11 @@
    "yorum_sayisi": 17,
    "puan": 3.9,
    "onceki_fiyat": 2239.0,
-   "stok_adedi": 19,
+   "stok_adedi": 15,
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HCD2F6YT",
    "baslik": "stanley quencher h2.0 flowstate tumbler 40oz pipetli termos bardak 1.18 litre - butter cabana gloss | paslanmaz çelik",
    "fiyat": 1799.0,
@@ -2733,7 +3055,21 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0HDTC8XB4",
+   "baslik": "stanley fresh-to-table kapakli kase 0.47 litre - pembe kuvars (rose quartz) | paslanmaz çelik",
+   "fiyat": 2699.0,
+   "hacim_litre": 0.47,
+   "aylik_satis_rozeti": null,
+   "aylik_satis_tahmini": null,
+   "yorum_sayisi": 4,
+   "puan": 4.7,
+   "onceki_fiyat": null,
+   "stok_adedi": null,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HDTFBMMX",
    "baslik": "stanley classic legendary food jar yemek termosu 0.7 litre - yeşil (hammertone green) | paslanmaz çelik",
    "fiyat": 2789.1,
@@ -2747,7 +3083,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HF13LNVH",
    "baslik": "stanley the transit fliptop mug 0.47l / 16oz daffodil termos as10130620058",
    "fiyat": 1734.45,
@@ -2761,7 +3097,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HFD78QFK",
    "baslik": "stanley the transit fliptop mug 0.47l yeşil termos, 10-13062-0054",
    "fiyat": 1950.0,
@@ -2775,7 +3111,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HFWSJYZ2",
    "baslik": "stanley the transit fliptop termos 0.35l / dark navy",
    "fiyat": 1549.0,
@@ -2789,7 +3125,21 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0HGMMWNQZ",
+   "baslik": "stanley klasik vakumlu çelik termos 1.9 lt/dark navy lacivert",
+   "fiyat": 3799.05,
+   "hacim_litre": 1.9,
+   "aylik_satis_rozeti": null,
+   "aylik_satis_tahmini": null,
+   "yorum_sayisi": null,
+   "puan": null,
+   "onceki_fiyat": 3999.0,
+   "stok_adedi": 4,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HGQSLR3K",
    "baslik": "stanley the iceflow flip straw pipetli termos bardak 0.70 lt/champagne",
    "fiyat": 2099.0,
@@ -2803,7 +3153,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HHJM6LPV",
    "baslik": "stanley vitalize bottle termos su şişesi 0.7 litre - siyah 2.0 | paslanmaz çelik",
    "fiyat": 2499.0,
@@ -2817,7 +3167,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HHJTD9M8",
    "baslik": "stanley vitalize bottle termos su şişesi 0.7 litre - pembe kuvars (rose quartz) | paslanmaz çelik",
    "fiyat": 2499.0,
@@ -2831,7 +3181,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HHNYVBF5",
    "baslik": "stanley classic legendary kaşikli yemek termosu | 0.4l / dark navy lacivert",
    "fiyat": 2299.0,
@@ -2845,7 +3195,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HHPJ6R97",
    "baslik": "stanley vitalize tempo termos 0.71 lt/dark navy lacivert",
    "fiyat": 2699.0,
@@ -2859,7 +3209,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HHPWK8PY",
    "baslik": "stanley vitalize tempo termos 0.71 lt/chalk beyaz",
    "fiyat": 2999.0,
@@ -2873,7 +3223,21 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0HJ2WF1Q5",
+   "baslik": "stanley the transit fliptop mug 0.47l haki-m0-5",
+   "fiyat": 2039.0,
+   "hacim_litre": 0.47,
+   "aylik_satis_rozeti": null,
+   "aylik_satis_tahmini": null,
+   "yorum_sayisi": null,
+   "puan": null,
+   "onceki_fiyat": 2299.0,
+   "stok_adedi": 4,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HJQM7K28",
    "baslik": "stanley vitalize tempo termos 0.71 lt/hot pink pembe",
    "fiyat": 3085.11,
@@ -2887,7 +3251,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HJYYD6T4",
    "baslik": "stanley iceflow flip straw tumbler 30 oz, rose quartz, 0,89 litre",
    "fiyat": 2499.0,
@@ -2901,7 +3265,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HLLCLW2M",
    "baslik": "stanley the everyday camp mug 0.23l termos bardak 10-13103-0052 sari",
    "fiyat": 1726.76,
@@ -2915,7 +3279,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HLLFGGGY",
    "baslik": "stanley the iceflow flip straw pipetli termos bardak 0.70 lt/coffee",
    "fiyat": 2099.0,
@@ -2929,7 +3293,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HLLGY7B9",
    "baslik": "stanley the café-to-go 0.35l termos bardak 10-21325-0007 yeşil",
    "fiyat": 2169.09,
@@ -2943,7 +3307,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HLLHQGJN",
    "baslik": "stanley the café-to-go 0.23l termos bardak 10-21326-0007 yeşil",
    "fiyat": 1999.0,
@@ -2957,7 +3321,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HMWWPDWG",
    "baslik": "stanley the iceflow flip straw 2.0 tumbler 0.89l pipetli termos 10-13424-0663 mavi",
    "fiyat": 2454.72,
@@ -2971,7 +3335,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HNK16FNB",
    "baslik": "stanley transit fliptop mug termos 0.35 lt mavi,parlak mavi",
    "fiyat": 1703.2,
@@ -2999,7 +3363,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HP6DKLL5",
    "baslik": "stanley the transit fliptop mug 0.47 litre paslanmaz çelik sizdirmaz termos bardak, krem",
    "fiyat": 1950.0,
@@ -3013,7 +3377,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HP6K19H5",
    "baslik": "stanley the iceflow flip straw 2.0 tumbler, 0.89l, krem",
    "fiyat": 2571.0,
@@ -3027,7 +3391,35 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0HP6PTS6T",
+   "baslik": "stanley the iceflow flip straw 2.0 tumbler 0.89 l, gri",
+   "fiyat": 2571.0,
+   "hacim_litre": 0.89,
+   "aylik_satis_rozeti": null,
+   "aylik_satis_tahmini": null,
+   "yorum_sayisi": null,
+   "puan": null,
+   "onceki_fiyat": 2899.0,
+   "stok_adedi": 4,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0HP6VW72Z",
+   "baslik": "stanley the quencher protour flip straw tumbler 1.18 l, çok renkli",
+   "fiyat": 2571.0,
+   "hacim_litre": 1.18,
+   "aylik_satis_rozeti": null,
+   "aylik_satis_tahmini": null,
+   "yorum_sayisi": null,
+   "puan": null,
+   "onceki_fiyat": 2899.0,
+   "stok_adedi": 2,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HQTCXWVZ",
    "baslik": "stanley iceflow™ flip straw tumbler pipetli termos 0.60 lt/hot pink",
    "fiyat": 2089.05,
@@ -3041,7 +3433,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HRB6ZG8S",
    "baslik": "stanley the quencher 1,18 litre pipetli termos bardak, nectarine",
    "fiyat": 5999.0,
@@ -3055,7 +3447,35 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0HRB74XR4",
+   "baslik": "stanley the quencher protour flip straw termos, 1,18 l, sari",
+   "fiyat": 3999.0,
+   "hacim_litre": 1.18,
+   "aylik_satis_rozeti": null,
+   "aylik_satis_tahmini": null,
+   "yorum_sayisi": null,
+   "puan": null,
+   "onceki_fiyat": null,
+   "stok_adedi": 1,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0HRBD8V6X",
+   "baslik": "stanley the quencher protour flip straw termos, 1,18 l, yeşil",
+   "fiyat": 3999.0,
+   "hacim_litre": 1.18,
+   "aylik_satis_rozeti": null,
+   "aylik_satis_tahmini": null,
+   "yorum_sayisi": null,
+   "puan": null,
+   "onceki_fiyat": null,
+   "stok_adedi": 1,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HTTW4RKM",
    "baslik": "stanley the transit fliptop termos 0.47l / blue dream stone",
    "fiyat": 1949.0,
@@ -3065,11 +3485,11 @@
    "yorum_sayisi": null,
    "puan": null,
    "onceki_fiyat": 2199.0,
-   "stok_adedi": null,
+   "stok_adedi": 20,
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HTTZ3LP2",
    "baslik": "stanley the iceflow flip straw pipetli termos bardak 0.89 lt/blue dream wildflower",
    "fiyat": 2649.55,
@@ -3083,7 +3503,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HTXW4NRF",
    "baslik": "stanley the stacking tumbler 0.47l termos bardak 10-11882-0095 sari",
    "fiyat": 1529.0,
@@ -3097,7 +3517,21 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
+   "asin": "B0HVDR3JR2",
+   "baslik": "stanley the quencher protour flip straw tumbler pipetli termos 1.18 lt/blue dream wildflower",
+   "fiyat": 3499.0,
+   "hacim_litre": 1.18,
+   "aylik_satis_rozeti": null,
+   "aylik_satis_tahmini": null,
+   "yorum_sayisi": null,
+   "puan": null,
+   "onceki_fiyat": 3899.0,
+   "stok_adedi": null,
+   "sponsorlu": 0
+  },
+  {
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HVDWGNZM",
    "baslik": "stanley the district pulse termos 0.35 lt/hammertone green",
    "fiyat": 2299.0,
@@ -3125,7 +3559,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HVKPVHSF",
    "baslik": "stanley the iceflow™ flip straw 2.0 pipetli termos bardak 0.89 lt / 30oz / coffee",
    "fiyat": 2599.0,
@@ -3139,7 +3573,7 @@
    "sponsorlu": 0
   },
   {
-   "tarih": "2026-12-16 22:56:25",
+   "tarih": "2026-12-17 06:05:10",
    "asin": "B0HVL166T7",
    "baslik": "stanley the iceflow™ flip straw 2.0 pipetli termos bardak 0.89 lt / 30oz / champagne",
    "fiyat": 2399.0,
